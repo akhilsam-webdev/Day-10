@@ -1,0 +1,149 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  color: black;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  height: 100%;
+  /* background-color: rgb(25, 25, 25); */
+  
+}
+
+.app{
+  padding: 1rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.card{
+  width: 500px;
+  /* height: 300px; */
+  border: 1px solid white;
+  border-radius: 1rem;
+  overflow: hidden;
+
+  display: flex;
+  flex-direction: column;
+  gap: .5rem;
+}
+
+.top{
+  width: 100%;
+  /* padding: 1rem; */
+  background-color: #B90B0A;
+
+  flex: .8;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  /* border-bottom: 1px solid white; */
+}
+h1{
+  text-align: center;
+  font-weight: 500;
+}
+
+.mid{
+  flex: 3;
+  /* background-color: green; */
+
+  display: flex;
+  /* border-bottom: 1px solid white; */
+  padding-inline: .5rem;
+  gap: .5rem;
+}
+
+.left{
+  flex: 1;
+  background-color: #B90B0A;
+  /* border-right: 1px solid white; */
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: .5rem;
+}
+
+.left img{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 1rem;
+}
+
+.right{
+  flex: 2;
+  /* background-color: crimson; */
+  display: flex;
+  flex-direction: column;
+
+}
+
+.a ,.b ,.c {
+  border: 1px solid #B90B0A;
+}
+
+.a,.b,.d{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  line-height: .95;
+}
+
+.c{
+  display: flex;
+  align-items: center;
+  /* justify-content: center; */
+}
+
+.le,.ri{
+  width: 50%;
+  /* border: 1px solid #B90B0A; */
+}
+.le{
+  border-right: 1px solid #B90B0A;
+}
+
+ .br{
+  border-bottom: 1px solid #B90B0A;
+}
+
+span{
+  opacity: .7;
+  font-weight: 500;
+}
+h3{
+  opacity: .7;
+  font-weight: 500;
+}
+
+h4{
+  color: #B90B0A;
+  font-weight: 500;
+}
+
+.bottom{
+  flex: .35;
+  display: flex;
+  flex-direction: column;
+  gap: .35rem;
+}
+
+.one{
+  border: 2px solid #B90B0A;
+}
+
+.two{
+  border: 3px solid #B90B0A;
+}
